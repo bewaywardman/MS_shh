@@ -67,6 +67,7 @@ for url in urlslist:
                     button.click()
 
                     # Wait a bit for download to start
+                    # seems like a long time but trust, can be large
                     page.wait_for_timeout(25000)
 
                     if downloads:
@@ -97,4 +98,5 @@ for url in urlslist:
                     print(f"✗ Error processing button {i + 1}: {e}")
                     continue
                 browser.close()
+
 
